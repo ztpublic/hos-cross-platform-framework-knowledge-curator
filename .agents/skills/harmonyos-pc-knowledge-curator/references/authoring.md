@@ -10,7 +10,7 @@ Keep concrete API names, error strings, ordering, units, configuration and owner
 
 1. Remove the source framework's wrapper: does the cause and remedy still hold for another consumer of the same platform/native API?
 2. If yes, write a common entry with the OS/runtime preconditions. If a concrete adapter remains useful, retain a framework-specific linked entry.
-3. If the behavior depends on QPA, Flutter's messenger, React Native's bridge, an Electron runtime port or Kotlin/Native target tooling, keep it specific even when another framework has a superficially similar symptom.
+3. If the behavior depends on QPA, Flutter's messenger, React Native's bridge, an Electron runtime port, Kotlin/Native target tooling or Tauri runtime/IPC/capability integration, keep it specific even when another framework has a superficially similar symptom.
 4. A generalization from one framework is an inference, recorded in provenance. It is not independent corroboration or a successful port of another framework.
 
 Examples: URI/path/grant separation is common; configuring QFileDialog's initial URI is Qt-specific. Resolving symbols and ELF dependencies is common; Flutter federated registration is Flutter-specific. Rust target ABI details are common native-layer conditions, not evidence of Kotlin Multiplatform or RN support.

@@ -12,7 +12,7 @@ import tempfile
 import os
 from collections import Counter
 
-FRAMEWORKS = {'flutter', 'qt', 'electron', 'react-native', 'kotlin-multiplatform'}
+FRAMEWORKS = {'flutter', 'qt', 'electron', 'react-native', 'kotlin-multiplatform', 'tauri'}
 ALIASES = {'rn': 'react-native', 'react native': 'react-native', 'kmp': 'kotlin-multiplatform', 'kotlin multiplatform': 'kotlin-multiplatform'}
 FIELDS = 'schema_version id title scope frameworks area topic_key status evidence_tier pc_validation when_to_use summary keywords applicability related path provenance'.split()
 STRINGS = 'id title scope area topic_key status evidence_tier pc_validation when_to_use summary applicability'.split()

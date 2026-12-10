@@ -1,6 +1,6 @@
 ---
 name: harmonyos-pc-knowledge-curator
-description: Summarize and maintain atomic HarmonyOS PC adaptation knowledge from Flutter, Qt, Electron, React Native and Kotlin Multiplatform projects. Use for importing migration notes, researching project adaptations, updating tracked source changes, or querying the CSV-indexed knowledge base; not for performing an application migration.
+description: Summarize and maintain atomic HarmonyOS PC adaptation knowledge from Flutter, Qt, Electron, React Native, Kotlin Multiplatform and Tauri projects. Use for importing migration notes, researching project adaptations, updating tracked source changes, or querying the CSV-indexed knowledge base; not for performing an application migration.
 ---
 
 # HarmonyOS PC knowledge curator
@@ -11,7 +11,7 @@ Turn adaptation evidence into practical, searchable solutions. Keep one mechanis
 
 Resolve this skill from the loaded SKILL.md. `config.json` selects the default database, initially `/Users/mac/projects/cross-platform-experiment`. An explicit `--database /absolute/path` overrides it; the shell's working directory does not. Never infer a different destination from the source checkout. Keep mutable knowledge outside this skill.
 
-Use `python3 <skill>/scripts/kb.py --database <db> check|index|stats` and `... search "terms" [--framework flutter|qt|electron|react-native|kotlin-multiplatform] [--scope common|framework-specific]`. Framework searches include common entries by default. The helper uses only Python's standard library.
+Use `python3 <skill>/scripts/kb.py --database <db> check|index|stats` and `... search "terms" [--framework flutter|qt|electron|react-native|kotlin-multiplatform|tauri] [--scope common|framework-specific]`. Framework searches include common entries by default. The helper uses only Python's standard library.
 
 Select the requested mode:
 
@@ -24,13 +24,13 @@ Before writing, run `check`, inspect `index.csv`, and read [schema.md](reference
 
 ## Classify and extract
 
-- `scope: common`: an OS, native-library or integration mechanism usable across frameworks under stated conditions. `frameworks: []` means no framework-specific requirement, not verification on all five frameworks.
+- `scope: common`: an OS, native-library or integration mechanism usable across frameworks under stated conditions. `frameworks: []` means no framework-specific requirement, not verification on every supported framework.
 - `scope: framework-specific`: the remedy depends on a framework API, embedding, plugin registry, build integration or runtime contract. List the actual framework(s).
 - Separate a common invariant from its framework adapter when each is useful independently. For example URI identity, path representation and access grants are common; Flutter XFile consumption or Qt QFileDialog argument mapping are adapter entries.
 - Split broad guides by independently actionable failure/solution. Merge duplicate mechanisms and attach multiple evidence records. Keep an unresolved observation as `status: unresolved`; never manufacture a successful remedy.
-- Search aliases such as RN/React Native and KMP/Kotlin Multiplatform, but store canonical names. Language/runtime labels such as Rust, C++, ArkTS, JVM or JavaScript belong in keywords/conditions; they are not additional top-level frameworks.
+- Search aliases such as RN/React Native and KMP/Kotlin Multiplatform, but store canonical names, including `tauri` for Tauri. Language/runtime labels such as Rust, C++, ArkTS, JVM or JavaScript belong in keywords/conditions; they are not additional top-level frameworks.
 
-PC applicability must describe the relevant window/input/display/storage/lifecycle boundary. Do not change phone-only evidence into PC verification by renaming a title. Product services, API gates, signing privileges and OpenHarmony versus HarmonyOS differences stay explicit. Electron/RN/KMP are supported curation categories; create no speculative framework entries to fill empty categories.
+PC applicability must describe the relevant window/input/display/storage/lifecycle boundary. Do not change phone-only evidence into PC verification by renaming a title. Product services, API gates, signing privileges and OpenHarmony versus HarmonyOS differences stay explicit. Electron/RN/KMP/Tauri are supported curation categories; create no speculative framework entries to fill empty categories.
 
 ## Persist and verify
 

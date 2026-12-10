@@ -7,7 +7,7 @@ Required metadata:
 - `schema_version`: 1; `id`: stable lowercase kebab-case matching filename.
 - `title`, `topic_key` (unique mechanism key), `area`, `summary`, `when_to_use`, `applicability`: nonempty strings.
 - `scope`: `common` or `framework-specific`.
-- `frameworks`: [] for common, or one or more of `flutter`, `qt`, `electron`, `react-native`, `kotlin-multiplatform` for specific.
+- `frameworks`: [] for common, or one or more of `flutter`, `qt`, `electron`, `react-native`, `kotlin-multiplatform`, `tauri` for specific.
 - `keywords`, `related`: arrays of strings; related contains existing entry IDs.
 - `status`: `scoped` or `unresolved` or `verified`.
 - `evidence_tier`: `imported-guidance`, `source-reviewed`, `build-tested`, `device-tested` or `runtime-tested`; this describes curator-performed evidence, not reported source results.
