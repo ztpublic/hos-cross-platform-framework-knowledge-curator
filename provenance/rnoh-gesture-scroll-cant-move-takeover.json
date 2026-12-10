@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "rnoh-gesture-scroll-cant-move-takeover",
+  "sources": [
+    {
+      "collection": "rnoh-gesture-handler",
+      "original_path": "react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/native/NativeGestureManagerScroll.cpp",
+      "snapshot": "provenance/snapshots/projects/rnoh-gesture-handler/2026-12-10/react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/native/NativeGestureManagerScroll.cpp",
+      "sha256": "85d21399ca5042fa3b7f0214f2dc7edfc1bd046ddf6e1653a2e4a9840271a006",
+      "revision": "b309470ed463dfd1fe0b44faccac878134b8cc72",
+      "license": "MIT",
+      "url": "https://gitcode.com/CPF-RN/rntpc_react-native-gesture-handler",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "rnoh-gesture-handler",
+      "original_path": "react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/native/NativeGestureHandler.h",
+      "snapshot": "provenance/snapshots/projects/rnoh-gesture-handler/2026-12-10/react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/native/NativeGestureHandler.h",
+      "sha256": "00928d7e2a7689db0cd8471e07554656ef6e85350043f65b29a40d037db71934",
+      "revision": "b309470ed463dfd1fe0b44faccac878134b8cc72",
+      "license": "MIT",
+      "url": "https://gitcode.com/CPF-RN/rntpc_react-native-gesture-handler",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

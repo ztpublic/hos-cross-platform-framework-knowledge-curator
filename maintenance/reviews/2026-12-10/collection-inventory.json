@@ -1,0 +1,24 @@
+[
+  {
+    "collection": "flutter-knowledge-import",
+    "checked_at": "2026-12-10",
+    "local_head": "0d01beb7f49ca9642107dc143da14e432841458c",
+    "remote_head": "90817867e21831c68a778ed1f30311514f482394",
+    "inventoried_files": 129,
+    "changed_or_new_mapped": 0,
+    "removed": 0,
+    "outcome": "Unchanged by per-file SHA-256 against 2026-10-27 baseline inventory; remote main remains an ancestor of local HEAD."
+  },
+  {
+    "collection": "qt-knowledge-import",
+    "checked_at": "2026-12-10",
+    "local_head": "e3f69039c6394ac7366449a9330b5749ce6a10b1",
+    "remote_main": "e3f69039c6394ac7366449a9330b5749ce6a10b1",
+    "remote_default_head": "aee0e4b1974a8fceceec052a9ae020244afc6923",
+    "remote_default_ref": "refs/heads/trunk (tag v3.1.0)",
+    "inventoried_files": 160,
+    "changed_or_new_mapped": 0,
+    "removed": 0,
+    "outcome": "Local 160-file inventory and remote refs/heads/main unchanged; remote default HEAD moved to trunk (v3.1.0) and was not switched without user decision."
+  }
+]

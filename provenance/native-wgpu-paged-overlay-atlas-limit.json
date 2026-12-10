@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "native-wgpu-paged-overlay-atlas-limit",
+  "sources": [
+    {
+      "collection": "liberika",
+      "original_path": "crates/erika/src/renderer/wgpu.rs",
+      "snapshot": "provenance/snapshots/projects/liberika/2026-12-10/crates/erika/src/renderer/wgpu.rs",
+      "sha256": "403755d0c05239d691a337c48b1ad38428e42d9f46364d11cd29a4c100f6d523",
+      "revision": "ef9916e9b9e8c3cd1df00d83ec0dd5a796d9ec20",
+      "license": "MPL-2.0; individual components retain their licenses.",
+      "url": "https://github.com/AimesSoft/liberika",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed.",
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

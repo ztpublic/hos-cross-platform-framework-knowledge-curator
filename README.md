@@ -2,7 +2,7 @@
 
 Reusable solutions for developers adapting cross-platform applications to HarmonyOS PC. Each entry is a Markdown file in [knowledge/](knowledge/); the structured, searchable catalog is [index.csv](index.csv).
 
-The installed curator is [`harmonyos-pc-knowledge-curator`](/Users/mac/.codex/skills/harmonyos-pc-knowledge-curator/SKILL.md), also installed for Claude Code at `~/.claude/skills/`. It supports importing notes, researching new adaptations, updating tracked sources and querying this database for Flutter, Qt, Electron, React Native, Kotlin Multiplatform and Tauri.
+The installed curator is [`harmonyos-pc-knowledge-curator`](.agents/skills/harmonyos-pc-knowledge-curator/SKILL.md) (also installed for Codex at `~/.codex/skills/` and Claude Code at `~/.claude/skills/`). It supports importing notes, researching new adaptations, updating tracked sources and querying this database for Flutter, Qt, Electron, React Native, Kotlin Multiplatform and Tauri.
 
 ## Classification
 
@@ -11,7 +11,7 @@ The installed curator is [`harmonyos-pc-knowledge-curator`](/Users/mac/.codex/sk
 
 For example, document URI identity and read/write grants are common; consuming an XFile or mapping QFileDialog suffix filters are framework adapters. General guidance and adapters link to one another.
 
-The database contains **283 entries: 130 common and 153 framework-specific**, including **8 Tauri adapters**. Framework queries include applicable common knowledge; use `stats` for current category counts, which may overlap for multi-framework entries.
+The database contains **301 entries: 139 common and 162 framework-specific**, including **10 Tauri adapters**. Framework queries include applicable common knowledge; use `stats` for current category counts, which may overlap for multi-framework entries.
 
 ## Query and maintenance
 
@@ -49,3 +49,5 @@ The [2026-10-27 update and discovery report](maintenance/UPDATE-2026-10-27.md) r
 The [2026-11-06 update and discovery report](maintenance/UPDATE-2026-11-06.md) records 219 screened commits across seven advanced refs, 20 screened candidates from a new AtomGit search channel, nine new contributing sources, 28 added entries and two extensions. There are 67 registered project/library/toolchain records plus two imported collections. Many AtomGit PC projects remain unscreened, and all PC validation remains `not-run`. Sources that reserve all rights or have no license keep hash-only evidence.
 
 The [deferred-lead report](maintenance/UPDATE-2026-11-06-LEADS.md) screened 22 further leads, adding 19 entries and two extensions. The registry now holds 75 project/library/toolchain records plus five knowledge collections. Tauri gained no new framework-specific entry, five new entries are documentation-only `imported-guidance`, and one is `unresolved`. Seven sources from these passes keep hash-only evidence. Many AtomGit results remain unscreened.
+
+The [2026-12-10 incremental update report](maintenance/UPDATE-2026-12-10.md) checked all 80 registered sources (65 unchanged git refs, 1 unchanged partial prototype, 2 unchanged local collections, and 12 advanced git refs totaling 581 commits), adding 18 source-reviewed entries (9 common, 4 Electron, 2 React Native, 2 Tauri, 1 KMP) and extending 2 existing entries. `zcode-ohos` keeps hash-only evidence, `qt-knowledge-import` remote `HEAD` moved to `trunk` (`v3.1.0`) without switching its tracked `main` branch, and all PC validation remains `not-run`.

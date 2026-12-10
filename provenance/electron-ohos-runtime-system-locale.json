@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "electron-ohos-runtime-system-locale",
+  "sources": [
+    {
+      "collection": "drawio-in-harmony",
+      "original_path": "harmony/DrawioHarmony/web_engine/src/main/ets/common/SystemLocaleBridge.ets",
+      "snapshot": "provenance/snapshots/projects/drawio-in-harmony/2026-12-10/harmony/DrawioHarmony/web_engine/src/main/ets/common/SystemLocaleBridge.ets",
+      "sha256": "add0d09566e7a61339e81770bc5e46659853493a8ab5568d3b49dca990d6a25d",
+      "revision": "e2a76f9b4945a2346d2f94499c551a20a9ec621f",
+      "license": "GPL-3.0 (repository LICENSE).",
+      "url": "https://github.com/Red-Sa1t/drawio-in-harmony",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "drawio-in-harmony",
+      "original_path": "harmony/DrawioHarmony/web_engine/src/main/ets/jsbindings/JsBindingMethod.ets",
+      "snapshot": "provenance/snapshots/projects/drawio-in-harmony/2026-12-10/harmony/DrawioHarmony/web_engine/src/main/ets/jsbindings/JsBindingMethod.ets",
+      "sha256": "256191ee2ee87d0655294bfa1c70a9eb3bfaf0e22ed7a6da16253a7c74d109fe",
+      "revision": "e2a76f9b4945a2346d2f94499c551a20a9ec621f",
+      "license": "GPL-3.0 (repository LICENSE).",
+      "url": "https://github.com/Red-Sa1t/drawio-in-harmony",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "drawio-in-harmony",
+      "original_path": "application/src/main/harmony-runtime.js",
+      "snapshot": "provenance/snapshots/projects/drawio-in-harmony/2026-12-10/application/src/main/harmony-runtime.js",
+      "sha256": "ef60b43f7a9475a6e8ead9f02f86eff1f674cd3b14a2d5d8fff5febf85a7518c",
+      "revision": "e2a76f9b4945a2346d2f94499c551a20a9ec621f",
+      "license": "GPL-3.0 (repository LICENSE).",
+      "url": "https://github.com/Red-Sa1t/drawio-in-harmony",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

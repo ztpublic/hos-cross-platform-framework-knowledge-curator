@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "tauri-ohos-appgallery-template-label-and-icon",
+  "sources": [
+    {
+      "collection": "tauri-gproxy",
+      "original_path": "scripts/ohos/configure-hap.py",
+      "snapshot": "provenance/snapshots/projects/tauri-gproxy/2026-12-10/scripts/ohos/configure-hap.py",
+      "sha256": "52d2eec4c5cc119471cb809e05a1fc0b41542a81c653f98c7b07289644453e69",
+      "revision": "76e1d462d86759493dcd2f71d985eb93c8bb9a9c",
+      "license": "AGPL-3.0-or-later",
+      "url": "https://github.com/LeenHawk/gproxy",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "tauri-gproxy",
+      "original_path": "distribution/mobile/README.md",
+      "snapshot": "provenance/snapshots/projects/tauri-gproxy/2026-12-10/distribution/mobile/README.md",
+      "sha256": "bd1938834ef6d397ca09d67aaac75da572246b4d07020ae0a99bcd5614883e3e",
+      "revision": "76e1d462d86759493dcd2f71d985eb93c8bb9a9c",
+      "license": "AGPL-3.0-or-later",
+      "url": "https://github.com/LeenHawk/gproxy",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

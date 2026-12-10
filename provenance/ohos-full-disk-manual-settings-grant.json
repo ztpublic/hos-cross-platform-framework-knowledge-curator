@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "ohos-full-disk-manual-settings-grant",
+  "sources": [
+    {
+      "collection": "zcode-ohos",
+      "original_path": "web_engine/src/main/ets/adapter/PermissionManagerAdapter.ets",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/web_engine/src/main/ets/adapter/PermissionManagerAdapter.ets.evidence.json",
+      "sha256": "ba3f8cc0f801cab6f3a835930e9c595c94f16d86f26230f7ceabbcca6024c2d2",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "zcode-ohos",
+      "original_path": "web_engine/src/main/module.json5",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/web_engine/src/main/module.json5.evidence.json",
+      "sha256": "a7570f03378ff1edf0642c7d6fe7d06b082123fe4f81abbe52c6b9e616fc41b6",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "zcode-ohos",
+      "original_path": "log.md",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/log.md.evidence.json",
+      "sha256": "2ef5697cefb0a614ffa5acf93dd7e390a166330c453d5f5d1c6f1c753a1fc67b",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed.",
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established.",
+    "Source has no repository-level license; provenance retains hash-only evidence records.",
+    "Grant mode observation (MANUAL_SETTINGS, errorReason 6) comes from source atm dump logs on one device generation."
+  ],
+  "source_reported_evidence": [
+    "Source reports atm dump confirmed grantMode=MANUAL_SETTINGS and requestPermissionsFromUser returned errorReason 6 without a prompt; settings jump granted access under /storage/Users/currentUser."
+  ]
+}

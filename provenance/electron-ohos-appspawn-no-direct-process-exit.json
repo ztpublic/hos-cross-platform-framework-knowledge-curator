@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "electron-ohos-appspawn-no-direct-process-exit",
+  "sources": [
+    {
+      "collection": "zcode-ohos",
+      "original_path": "hvigor/plugin/templates/wrapper.mjs",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/hvigor/plugin/templates/wrapper.mjs.evidence.json",
+      "sha256": "810e591e9fc2d9515001b5fa7d3d9bd2b84f6710ac0c6a6e42d1c62457f67eea",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "zcode-ohos",
+      "original_path": "docs/patch-inventory.md",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/docs/patch-inventory.md.evidence.json",
+      "sha256": "a3833bda3dbccc65f132846a624c481bc627dbddde17a718b9afc49c2cda1301",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established.",
+    "Source has no repository-level license; provenance retains hash-only evidence records."
+  ],
+  "source_reported_evidence": [
+    "Source cites faultlogger evidence of appspawn_server logging 'Unexpected call: exit(0)' and aborting with SIGABRT under OHOS Electron 40.1."
+  ]
+}

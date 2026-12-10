@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "electron-ohos-addon-hap-libs-and-explicit-napi-register",
+  "sources": [
+    {
+      "collection": "zcode-ohos",
+      "original_path": "native/jit-unlock/jit_unlock.cc",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/native/jit-unlock/jit_unlock.cc.evidence.json",
+      "sha256": "ef1f2f1cb5c492f619be1d0d272ea046f564560f4a79a3007276c4c695b5c7c0",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "zcode-ohos",
+      "original_path": "native/jit-unlock/build.sh",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/native/jit-unlock/build.sh.evidence.json",
+      "sha256": "c185802480ad7d80d3617498ef0eb2e1d195705cfce0a71ab38c1ec9fce65b99",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "zcode-ohos",
+      "original_path": "web_engine/src/main/resources/resfile/resources/app/entry.mjs",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/web_engine/src/main/resources/resfile/resources/app/entry.mjs.evidence.json",
+      "sha256": "dc46440dcb4317c978a2c07c25268d8d7df612c0fc00a90455b071d08d1e2c7c",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "zcode-ohos",
+      "original_path": "docs/patch-inventory.md",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/docs/patch-inventory.md.evidence.json",
+      "sha256": "a3833bda3dbccc65f132846a624c481bc627dbddde17a718b9afc49c2cda1301",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established.",
+    "Source has no repository-level license; provenance retains hash-only evidence records.",
+    "PR_SET_JITFORT (0x6a6974) and direct AArch64 svc #0 syscall number 167 are private/target-specific kernel interfaces; verify against target OS versions before adopting."
+  ],
+  "source_reported_evidence": [
+    "Source reports identical 4 KB zero-dependency probe addons failed with ERR_DLOPEN_FAILED from resfile/el2 under OHOS Electron 40.1 but loaded from /data/storage/el1/bundle/libs/arm64/, and main/host/agent processes all returned enableJIT rc=0."
+  ]
+}

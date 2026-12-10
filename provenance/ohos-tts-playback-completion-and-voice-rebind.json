@@ -11,15 +11,27 @@
       "license": "MIT",
       "url": "https://atomgit.com/oh-flutter/flutter_tts_ohos",
       "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "flutter-tts-ohos",
+      "original_path": "README.md",
+      "snapshot": "provenance/snapshots/projects/flutter-tts-ohos/2026-12-10/README.md",
+      "sha256": "ce22623c54540e0684d340a6aefa169e4b53606e3138faacf080e6d2f607276f",
+      "revision": "e59b9d5af22de8e4132aca84e8780595d997e6c6",
+      "license": "MIT",
+      "url": "https://atomgit.com/oh-flutter/flutter_tts_ohos",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
     }
   ],
   "transformations": [
     "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
     "Checks describe proposed acceptance cases; they were not executed.",
-    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks.",
+    "Recorded source-documented minimum API 18 (HarmonyOS 5.1.0(18)) compatibility floor from example build-profile.json5."
   ],
   "limitations": [
     "No application build, device, emulator or PC validation performed by this curation.",
-    "Selected implementation paths only; published-package behavior is not established."
+    "Selected implementation paths only; published-package behavior is not established.",
+    "Minimum API 18 note comes from the source repository's README citing example/ohos/build-profile.json5, not curator device testing."
   ]
 }

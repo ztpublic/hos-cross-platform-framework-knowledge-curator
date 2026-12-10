@@ -31,12 +31,33 @@
       "license": "KuiklyUI License; custom license, existing notice retained.",
       "url": "https://github.com/Tencent-TDS/KuiklyUI",
       "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/expand/components/input/KRTextFieldView.cpp",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/expand/components/input/KRTextFieldView.cpp",
+      "sha256": "7b21b8bd2a8392685d13bb27b093af77f8be4a45e6b1eecf38db44ae7eaf87a6",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/utils/KRUtfUtil.cpp",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/utils/KRUtfUtil.cpp",
+      "sha256": "917d2d8fd688694bdcd1603774531f4159e3decf8b53c7033349e36d31926581",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
     }
   ],
   "transformations": [
     "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
     "Checks describe proposed acceptance cases; they were not executed.",
-    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks.",
+    "Extended with OnWillInsertText fixed-buffer UTF-8 tail trimming while preserving the pre-trim truncation flag from pinned commit 99e03f2/f6e33ca."
   ],
   "limitations": [
     "No application build, device, emulator or PC validation performed by this curation.",

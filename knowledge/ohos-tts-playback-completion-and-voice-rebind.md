@@ -54,6 +54,8 @@ Treat CoreSpeechKit onComplete as finished only when response.type is 1, and shu
 
 Queue or reject speak requests during re-initialization. Check engine availability first and offer a non-speech fallback.
 
+**Minimum API level note.** The reviewed plugin's example targets `compatibleSdkVersion` `5.1.0(18)` (`runtimeOS: HarmonyOS`), while the plugin HAR itself does not pin `minAPIVersion` in `module.json5`; verify CoreSpeechKit availability and API floor on older targets before shipping.
+
 ## Common mistakes
 
 Treating every onComplete as the end. Leaving results unresolved on stop. Reusing a shut-down engine.

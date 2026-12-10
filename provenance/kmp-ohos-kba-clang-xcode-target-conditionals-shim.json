@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "kmp-ohos-kba-clang-xcode-target-conditionals-shim",
+  "sources": [
+    {
+      "collection": "kuikly-sqlite",
+      "original_path": "kuiklySqlite/build.ohos.gradle.kts",
+      "snapshot": "provenance/snapshots/projects/kuikly-sqlite/2026-12-10/kuiklySqlite/build.ohos.gradle.kts",
+      "sha256": "eb3ab78d711c876541c2a4b806c8f3ad581e6c62ec3db685e9dda1190c0c63a3",
+      "revision": "1d1e66187713573c4af2787de17c9ec1e995d11b",
+      "license": "MIT; bundled SQLite has its own public-domain notice.",
+      "url": "https://github.com/HD-L/KuiklyUISqlite",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

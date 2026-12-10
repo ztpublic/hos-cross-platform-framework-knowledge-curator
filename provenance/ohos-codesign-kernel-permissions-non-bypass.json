@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "ohos-codesign-kernel-permissions-non-bypass",
+  "sources": [
+    {
+      "collection": "zcode-ohos",
+      "original_path": "electron/src/main/module.json5",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/electron/src/main/module.json5.evidence.json",
+      "sha256": "208703c8375006a4d8a8e5dc1024b33c2b8814869d2ea3c2af50657e8ae865b3",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "zcode-ohos",
+      "original_path": "log.md",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/log.md.evidence.json",
+      "sha256": "2ef5697cefb0a614ffa5acf93dd7e390a166330c453d5f5d1c6f1c753a1fc67b",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed.",
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established.",
+    "Source has no repository-level license; provenance retains hash-only evidence records.",
+    "Negative findings come from source CDP tests inside one application process on one OHOS generation; platform policy on future OS versions may differ."
+  ],
+  "source_reported_evidence": [
+    "Source reports atm dump showed all four kernel.*/ALLOW_EXTERNAL_NATIVE_CODE permissions granted (grantFlag=4), yet unsigned .node dlopen still failed with 'load library header failed' in MUSL-LDSO and unsigned static ELF execFileSync failed with EACCES, while signed HAP libs/ copies succeeded."
+  ]
+}

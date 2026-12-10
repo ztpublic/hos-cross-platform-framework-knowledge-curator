@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "rnoh-gesture-rn-touch-lock-sharing",
+  "sources": [
+    {
+      "collection": "rnoh-gesture-handler",
+      "original_path": "react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/NativeGestureManager.cpp",
+      "snapshot": "provenance/snapshots/projects/rnoh-gesture-handler/2026-12-10/react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/NativeGestureManager.cpp",
+      "sha256": "f4cc4b6c0f0fddc4a2b660030df7a58a86b6276bd041d2407f21d7468d5984da",
+      "revision": "b309470ed463dfd1fe0b44faccac878134b8cc72",
+      "license": "MIT",
+      "url": "https://gitcode.com/CPF-RN/rntpc_react-native-gesture-handler",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "rnoh-gesture-handler",
+      "original_path": "react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/componentInstances/RNGestureHandlerRootViewComponentInstance.cpp",
+      "snapshot": "provenance/snapshots/projects/rnoh-gesture-handler/2026-12-10/react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/componentInstances/RNGestureHandlerRootViewComponentInstance.cpp",
+      "sha256": "c6ebae952943a72b066fec83e6b4b166020bd56761cb57da3d1dc91f5b1c75fa",
+      "revision": "b309470ed463dfd1fe0b44faccac878134b8cc72",
+      "license": "MIT",
+      "url": "https://gitcode.com/CPF-RN/rntpc_react-native-gesture-handler",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "rnoh-gesture-handler",
+      "original_path": "react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/native/NativeGestureManagerOrchestration.cpp",
+      "snapshot": "provenance/snapshots/projects/rnoh-gesture-handler/2026-12-10/react-native-harmony-gesture-handler/harmony/gesture_handler/src/main/cpp/native/NativeGestureManagerOrchestration.cpp",
+      "sha256": "d866a942a9637e1c624cc40df73a2526d410dac867eb00bf85baff57fd175cce",
+      "revision": "b309470ed463dfd1fe0b44faccac878134b8cc72",
+      "license": "MIT",
+      "url": "https://gitcode.com/CPF-RN/rntpc_react-native-gesture-handler",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

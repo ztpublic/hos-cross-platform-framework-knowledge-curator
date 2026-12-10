@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "native-ohos-vp-px-double-precision-typography",
+  "sources": [
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/core/KRRenderCore.cpp",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/core/KRRenderCore.cpp",
+      "sha256": "4950c92fdf251247173a518afb95b2794d2bbe4b5f62314a47aa63f9b1e573aa",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/foundation/KRConfig.h",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/foundation/KRConfig.h",
+      "sha256": "fa57bcb7653b30b8e770741a56d8238ef026e8fb79513005662d5536c83e71e1",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/expand/components/richtext/KRRichTextShadow.cpp",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/expand/components/richtext/KRRichTextShadow.cpp",
+      "sha256": "e68fcb51afefe10105c718cdf1331d2369be392442464a19dcb3751b316ed425",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed.",
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

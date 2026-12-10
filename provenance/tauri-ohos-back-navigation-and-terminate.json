@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "tauri-ohos-back-navigation-and-terminate",
+  "sources": [
+    {
+      "collection": "tauri-gproxy",
+      "original_path": "scripts/ohos/application/EntryAbility.ets",
+      "snapshot": "provenance/snapshots/projects/tauri-gproxy/2026-12-10/scripts/ohos/application/EntryAbility.ets",
+      "sha256": "a29f893ccc410a8b00aa6601f9992ad0a033102101417b464dc3cdda1ccef149",
+      "revision": "76e1d462d86759493dcd2f71d985eb93c8bb9a9c",
+      "license": "AGPL-3.0-or-later",
+      "url": "https://github.com/LeenHawk/gproxy",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "tauri-gproxy",
+      "original_path": "scripts/ohos/application/GproxyBackground.ets",
+      "snapshot": "provenance/snapshots/projects/tauri-gproxy/2026-12-10/scripts/ohos/application/GproxyBackground.ets",
+      "sha256": "a6a19e159f6c2b05cb323b53a4311e09a37f845583f794e05b1384188e4a799a",
+      "revision": "76e1d462d86759493dcd2f71d985eb93c8bb9a9c",
+      "license": "AGPL-3.0-or-later",
+      "url": "https://github.com/LeenHawk/gproxy",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "tauri-gproxy",
+      "original_path": "crates/gproxy-host-tauri/src/ipc/table.rs",
+      "snapshot": "provenance/snapshots/projects/tauri-gproxy/2026-12-10/crates/gproxy-host-tauri/src/ipc/table.rs",
+      "sha256": "3f2b83360092a017f8443a7373b4edce9c398a49b465f83be2699cc747a51967",
+      "revision": "76e1d462d86759493dcd2f71d985eb93c8bb9a9c",
+      "license": "AGPL-3.0-or-later",
+      "url": "https://github.com/LeenHawk/gproxy",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "tauri-gproxy",
+      "original_path": "crates/gproxy-host-tauri/src/ohos.rs",
+      "snapshot": "provenance/snapshots/projects/tauri-gproxy/2026-12-10/crates/gproxy-host-tauri/src/ohos.rs",
+      "sha256": "52ba8a2f4d8b4b390c510b7dd359e2e0d54c785d566e50a56affcbaf2968f7cd",
+      "revision": "76e1d462d86759493dcd2f71d985eb93c8bb9a9c",
+      "license": "AGPL-3.0-or-later",
+      "url": "https://github.com/LeenHawk/gproxy",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

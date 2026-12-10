@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "native-arkui-dialog-keyboard-avoid-bounds",
+  "sources": [
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/expand/components/modal/KRModalView.cpp",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/expand/components/modal/KRModalView.cpp",
+      "sha256": "574a6ae31ce655bd287850722278f6d9c4f5acf34cdeddceed8940df4b9b9908",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/expand/components/modal/KRModalView.h",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/expand/components/modal/KRModalView.h",
+      "sha256": "f1f3361e868cda2a02abdb91a8161b8aaf1e88ca2f98bcfea8300dca3d49dc47",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed.",
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

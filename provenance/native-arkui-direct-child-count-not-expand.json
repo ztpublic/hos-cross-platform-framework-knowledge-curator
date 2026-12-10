@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "native-arkui-direct-child-count-not-expand",
+  "sources": [
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/export/IKRRenderViewExport.cpp",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/export/IKRRenderViewExport.cpp",
+      "sha256": "3e09b68d04f6af4410ca0ba30e98d4ad432a024b7f3c6423a0c19d938a65f824",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    },
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/export/IKRRenderViewExport.h",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/export/IKRRenderViewExport.h",
+      "sha256": "d71a23461c7fc7ddbc379c0e1c0c9bb0134dda476747e970989b072edc623c8b",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed.",
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

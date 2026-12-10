@@ -53,6 +53,8 @@ Cap pasted text on a UTF-8 character boundary and use replacing decoders in ArkU
 
 Replacement changes text only when the input is ill-formed; legitimate text is untouched. Where data integrity matters more than continuity, return an explicit error instead, still without throwing across the callback.
 
+**Fixed-size insert callbacks (`OnWillInsertText`).** `OH_ArkUI_NodeEvent_GetStringValue` copies at most `MAX_INSERT_LENGTH - 1` bytes into a caller-provided buffer, which can itself end mid-UTF-8 sequence before your filter runs. Scan the NUL-terminated buffer once to find both its raw byte length and its longest complete UTF-8 prefix, record `insertBufferTruncated = (rawLength >= MAX_INSERT_LENGTH - 1)` before trimming the incomplete tail, and then NUL-terminate at the safe boundary so the temporary max-length path is not skipped.
+
 ## Common mistakes
 
 Fixing only the truncation leaves any other ill-formed source able to crash the app. Fixing only the decoder hides truncation as replacement characters in the input.

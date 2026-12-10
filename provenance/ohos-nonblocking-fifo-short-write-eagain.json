@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "ohos-nonblocking-fifo-short-write-eagain",
+  "sources": [
+    {
+      "collection": "zcode-ohos",
+      "original_path": "hvigor/plugin/templates/agent-host.mjs",
+      "snapshot": "provenance/snapshots/projects/zcode-ohos/2026-12-10/hvigor/plugin/templates/agent-host.mjs.evidence.json",
+      "sha256": "1f13084441db11930d3f4652f37ccbee93aadf86147819dd675f556b0128912d",
+      "revision": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "license": "No repository-level license found. Hash-only evidence retained.",
+      "url": "https://atomgit.com/LiquidStudio/zcode",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed.",
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established.",
+    "Source has no repository-level license; provenance retains hash-only evidence records."
+  ],
+  "source_reported_evidence": [
+    "Source reports 128 KB and 512 KB frames were truncated at 65536 bytes before the fix, stalling subsequent RPCs; after adding writeAllToStdin (32 KB slices + 5 ms EAGAIN retry), 128 KB/512 KB/2 MB frames delivered in 7 ms/31 ms/148 ms and a 2.4 MB pasted image succeeded on device."
+  ]
+}

@@ -27,8 +27,8 @@
         "identity": "exact local per-file SHA-256, including modified/untracked content",
         "outcome": "Mapped consumer/provenance content unchanged; two newly inventoried Flutter generated indexes are orchestration material, not reimports."
       },
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "remote_observed_commit": "90817867e21831c68a778ed1f30311514f482394",
       "remote_relationship": "Remote main is an ancestor of the newer imported local HEAD; preserve exact local snapshots and analyzed_commit:null."
     },
@@ -53,9 +53,10 @@
         "identity": "exact local per-file SHA-256, including modified/untracked content",
         "outcome": "Mapped consumer/provenance content unchanged; two newly inventoried Flutter generated indexes are orchestration material, not reimports."
       },
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
-      "remote_observed_commit": "e3f69039c6394ac7366449a9330b5749ce6a10b1"
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
+      "remote_observed_commit": "e3f69039c6394ac7366449a9330b5749ce6a10b1",
+      "remote_default_head_note": "Recorded refs/heads/main remains e3f69039c6394ac7366449a9330b5749ce6a10b1 and local 160-file inventory is unchanged; remote default HEAD moved to refs/heads/trunk (v3.1.0, aee0e4b1974a8fceceec052a9ae020244afc6923). Branch not switched automatically."
     },
     {
       "id": "dsh-desktop-hos",
@@ -64,8 +65,8 @@
       "framework": "electron",
       "aliases": [],
       "selected_ref": "main",
-      "observed_commit": "6ca565388192c25dac3c4e456707084ce9c3d5bb",
-      "analyzed_commit": "6ca565388192c25dac3c4e456707084ce9c3d5bb",
+      "observed_commit": "7791116e03c31c90247dff8be47cb47d569fa951",
+      "analyzed_commit": "7791116e03c31c90247dff8be47cb47d569fa951",
       "license": "MIT",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/dsh-desktop-hos",
       "working_tree_status": "",
@@ -90,10 +91,10 @@
         "native-ohos-flock-rejected",
         "native-self-extract-gnu-long-names"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed Electron runtime/JIT, native-addon ABI and non-PTY command execution.",
       "source_reported_validation": "Device measurements on HarmonyOS 6.1.0.135 (API 24) for Electron startup, JIT, native addons and non-PTY execution; not rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "license_notice": "maintenance/licenses/dsh-desktop-hos-MIT.txt",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json",
       "update_ref": "refs/kb-update/main"
@@ -124,10 +125,10 @@
         "qt-ohos-link-gc-static-registration",
         "qt-ohos-system-lib-duplication"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed Qt application startup, resource and plugin loading, linker retention and system-library packaging.",
       "source_reported_validation": "A release HAP on a 2in1 device loaded 25 plugins, registered formats and opened layouts; not rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "license_notice": "maintenance/licenses/klayout-GPL-3.0.txt",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
@@ -151,10 +152,10 @@
       "knowledge_ids": [
         "qt-ohos-secondary-ability-process"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed a Qt dual-process PC launch architecture.",
       "source_reported_validation": "The README describes a dual-process PC launch architecture; no device run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "license_notice": "maintenance/licenses/ohos-pc-launcher-BSD.txt",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
@@ -184,10 +185,10 @@
         "kmp-ohos-compose-target",
         "kmp-ohos-compose-host"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed an OH-adapted Compose Multiplatform target and ArkTS host.",
       "source_reported_validation": "The README and notes describe a working OH HAP; no build was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -218,10 +219,10 @@
         "rnoh-js-bundle-platform",
         "rnoh-ohos-package-adaptation"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed an RNOH native host, harmony Metro bundle and OH package adaptation.",
       "source_reported_validation": "The README describes an RNOH seed application; no build or device run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -248,10 +249,10 @@
         "electron-ohos-builder-packaging",
         "electron-ohos-platform-capability-gates"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed an Electron OH packaging pipeline and platform feature gates.",
       "source_reported_validation": "The documentation reports a working 2in1/tablet HAP; no build was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "license_notice": "maintenance/licenses/doubao-watermark-lab-MIT.txt",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
@@ -280,10 +281,10 @@
         "qt6-ohos-subwindow-surfaces",
         "qt6-ohos-subwindow-input"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed Qt 6 OH high-DPI, subwindow surface and subwindow input integration.",
       "source_reported_validation": "The porting record reports OCR/injected-input verification on a 2in1 device; no run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "license_notice": "maintenance/licenses/ohshark-Qt-LGPL-NOTICE.md",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
@@ -315,10 +316,10 @@
         "qt6-ohos-subtitle-overlay",
         "qt6-ohos-avsession-bridge"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed Qt 6 native video texture, subtitle overlay and AVSession integration.",
       "source_reported_validation": "The porting notes report hardware-texture playback, SRT/external/embedded ASS subtitles, AVSession controls and background audio on a 2in1 device; no run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -353,10 +354,10 @@
         "qt6-ohos-gl4es-draw-batching",
         "qt6-ohos-single-ability-splash"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed Qt 6 GL translation state, draw batching and single-Ability splash startup.",
       "source_reported_validation": "The porting notes report a working 3D GUI, Preferences, splash cold-start frames and large-model rotation on a 2in1 device; no run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "license_notice": "maintenance/licenses/freecad-LGPL-2.1.txt",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
@@ -384,10 +385,10 @@
         "qt-ohos-embedded-file-dialogs",
         "qt-ohos-arkts-chrome-insets"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed a Qt/ArkTS hybrid work-folder grant, embedded file dialogs and ArkTS chrome insets.",
       "source_reported_validation": "The README reports working file operations, embedded dialogs and 2in1 UI on API 26; no run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -416,10 +417,10 @@
         "electron-ohos-resfile-injection",
         "electron-ohos-process-isolation"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed an ElectronEgg HAP resource-injection pipeline and multi-process ability split.",
       "source_reported_validation": "The adaptation record reports T0/T1 device runs and classifies multi-window/multi-instance as untested T2; no run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -449,10 +450,10 @@
         "qt-ohos-qml-module-bundling",
         "qt-ohos-kde-shims"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed QML module bundling and a KF6 compatibility shim layer for a Qt/KDE PC port.",
       "source_reported_validation": "The port notes report a device-tested core typing flow and a 36M HAP; no run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -462,8 +463,8 @@
       "framework": "electron",
       "aliases": [],
       "selected_ref": "main",
-      "observed_commit": "ca26149d68de99ede846b586d63286a128757a98",
-      "analyzed_commit": "ca26149d68de99ede846b586d63286a128757a98",
+      "observed_commit": "e2a76f9b4945a2346d2f94499c551a20a9ec621f",
+      "analyzed_commit": "e2a76f9b4945a2346d2f94499c551a20a9ec621f",
       "license": "GPL-3.0 (repository LICENSE).",
       "license_notice": "maintenance/licenses/drawio-in-harmony-GPL-3.0.txt",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/drawio-in-harmony",
@@ -480,12 +481,13 @@
         "electron-ohos-asar-store-precheck",
         "electron-ohos-hardware-shortcut-modifier-replay",
         "electron-ohos-older-runtime-shims",
-        "electron-ohos-statusbar-openurl"
+        "electron-ohos-statusbar-openurl",
+        "electron-ohos-runtime-system-locale"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed an Electron version-gap shim layer and status-bar/open-url host integration.",
       "source_reported_validation": "The adaptation notes report targeted unit tests and a validated host; no device run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json",
       "update_ref": "refs/kb-update/main"
     },
@@ -514,10 +516,10 @@
         "electron-ohos-local-static-server",
         "electron-ohos-private-hnp"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed a loopback static-server runtime and private-HNP packaging for a web IDE.",
       "source_reported_validation": "The build notes report a signed HAP and simulator verification; no run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json",
       "update_ref": "refs/kb-update/main",
       "history_note": "Remote history was rewritten; the new tip is not a descendant of 18b16874 but has the identical tree. Local checkout and its staged state were left untouched."
@@ -549,10 +551,10 @@
         "kmp-ohos-dependency-and-renderer",
         "kmp-ohos-rawfile-resources"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed OH-specific KMP artifact selection, Compose renderer choice and rawfile resource loading.",
       "source_reported_validation": "The README reports Android/iOS/OH targets and the build configuration is present; no build or device run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -579,10 +581,10 @@
         "electron-ohos-window-types",
         "electron-ohos-main-inspect"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed Electron OH subwindow/floating-window host logic and main-process inspection setup.",
       "source_reported_validation": "The template documents the window/debug workflows and provides host adapters; no build or device run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -607,10 +609,10 @@
         "rnoh-offline-bundle-and-fonts",
         "rnoh-har-reactcommon-extraction"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed RNOH offline bundle/asset/font packaging and a HAR ReactCommon extraction workaround.",
       "source_reported_validation": "The porting notes report a clone-and-run HAP and a CMake build after restoring ReactCommon; no build was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -635,10 +637,10 @@
         "qt-ohos-external-clipboard-paste",
         "qt-ohos-default-font-metrics"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Recorded unresolved external-clipboard and default-font-metrics gaps from a Qt Widgets PC port.",
       "source_reported_validation": "The port README reports core editing as working and explicitly lists external clipboard paste and oversized menu fonts as unresolved; no run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -667,10 +669,10 @@
         "flutter-ohos-versioned-so-packaging",
         "flutter-ohos-target-platform-vendoring"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed Flutter OH PC form-factor detection, versioned native-library packaging and TargetPlatform vendoring.",
       "source_reported_validation": "The port notes report a working HAP build and mobile/PC interaction split; no build or device run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
     },
     {
@@ -680,8 +682,8 @@
       "framework": "kotlin-multiplatform",
       "aliases": [],
       "selected_ref": "main",
-      "observed_commit": "9309a6175a419c58de5f4a573398177106193bb1",
-      "analyzed_commit": "9309a6175a419c58de5f4a573398177106193bb1",
+      "observed_commit": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "analyzed_commit": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
       "license": "KuiklyUI License (custom; see LICENSE).",
       "license_notice": "maintenance/licenses/kuiklyui-LICENSE.txt",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/2026-10-27/kuiklyui.git",
@@ -701,12 +703,16 @@
         "kmp-kuikly-ohos-sync-gesture-context-scheduling",
         "napi-handle-scope-without-js-frame",
         "native-arkui-callback-no-throw-text",
-        "native-custom-text-app-font-scale-cap"
+        "native-custom-text-app-font-scale-cap",
+        "native-arkui-direct-child-count-not-expand",
+        "native-arkui-dialog-keyboard-avoid-bounds",
+        "native-arkui-cleanup-before-worker-dtor",
+        "native-ohos-vp-px-double-precision-typography"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Source-reviewed KuiklyUI OH host integration (Kotlin .so + renderer HAR/NAPI) and synchronous resize handling.",
       "source_reported_validation": "The demo build script and host delegate describe the integration; no build or device run was rerun.",
-      "checked_at": "2026-11-06",
+      "checked_at": "2026-12-10",
       "incremental_review": {
         "previous_analyzed_commit": "277b69d1bb043ae6ce87415ad0d28df17de1a12c",
         "observed_commit": "7af1515cb9e093b07d65b5780347de06bee865e6",
@@ -738,8 +744,8 @@
         "flutter-ohos-pc-form-factor",
         "ohos-native-form-factor-classification"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "incremental_review": {
@@ -776,8 +782,8 @@
         "kmp-filekit-picker-descriptor-ownership",
         "picker-cancellation-concurrency"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
@@ -803,8 +809,8 @@
         "qt-ohos-save-picker-name-and-format",
         "qt-ohos-window-stage-recreation"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
@@ -837,8 +843,8 @@
       "knowledge_ids": [
         "qt-flutter-ohos-embedded-node-host"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "frameworks": [
@@ -877,8 +883,8 @@
         "kmp-ohos-resource-environment-main-thread",
         "native-avsession-metadata-asset-id"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
@@ -914,8 +920,8 @@
         "kmp-ohos-dependency-and-renderer",
         "native-curl-explicit-ca-bundle"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "incremental_review": {
@@ -947,8 +953,8 @@
       "knowledge_ids": [
         "kmp-napi-string-allocator-ownership"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
@@ -975,8 +981,8 @@
       "knowledge_ids": [
         "native-c-wrapper-optional-string-lifetime"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
@@ -988,8 +994,8 @@
       "framework": "flutter",
       "aliases": [],
       "selected_ref": "main",
-      "observed_commit": "bf6f17b883ca91cb2b6076597d41c1bebc1d5166",
-      "analyzed_commit": "bf6f17b883ca91cb2b6076597d41c1bebc1d5166",
+      "observed_commit": "ef9916e9b9e8c3cd1df00d83ec0dd5a796d9ec20",
+      "analyzed_commit": "ef9916e9b9e8c3cd1df00d83ec0dd5a796d9ec20",
       "license": "MPL-2.0; individual components retain their licenses.",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/2026-10-27/liberika.git",
       "working_tree_status": "No checkout; pinned source text read through GitHub connector.",
@@ -1008,10 +1014,12 @@
         "native-avcodec-native-buffer-format",
         "native-bridge-stale-handle-identity",
         "native-bridge-weak-optional-runtime-symbol",
-        "native-wgpu-gles-adapter-limits"
+        "native-wgpu-gles-adapter-limits",
+        "arkts-strict-type-awaited-napi-results",
+        "native-wgpu-paged-overlay-atlas-limit"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "incremental_review": {
@@ -1048,8 +1056,8 @@
         "qt-ohos-external-clipboard-paste",
         "qt-pyqt-ohos-subwindow-adoption"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
@@ -1078,8 +1086,8 @@
       "knowledge_ids": [
         "rnoh-native-component-registration-parity"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
@@ -1103,8 +1111,8 @@
       "knowledge_ids": [
         "native-directory-polling-fallback"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
@@ -1134,8 +1142,8 @@
         "electron-ohos-napi-symbol-owner",
         "electron-ohos-non-pty-exec"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Complete snapshot review for the listed mechanisms and paths; not an audit of every historical commit or application feature.",
       "source_reported_validation": "See entry provenance and retained source documents; no reported build/device result was rerun.",
       "last_ref_audit": "maintenance/reviews/2026-10-27/ref-audit.json"
@@ -1175,8 +1183,8 @@
         "tauri-ohos-plugin-command-registration",
         "rust-ohos-target-cfg"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Selected OH integration paths only; no whole-repository history review.",
       "source_reported_validation": "Source claims retained in README/issue snapshots; none rerun.",
       "review_status": "complete-for-listed-paths-after-index-check",
@@ -1210,8 +1218,8 @@
         "tauri-ohos-ability-host",
         "tauri-ohos-ability-white-screen"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Selected OH integration paths only; no whole-repository history review.",
       "source_reported_validation": "Source claims retained in README/issue snapshots; none rerun.",
       "review_status": "complete-for-listed-paths-after-index-check",
@@ -1257,8 +1265,8 @@
         "tauri-ohos-explicit-config-overlay",
         "rust-ohos-target-cfg"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Selected OH integration paths only; no whole-repository history review.",
       "source_reported_validation": "Source claims retained in README/issue snapshots; none rerun.",
       "review_status": "complete-for-listed-paths-after-index-check",
@@ -1288,8 +1296,8 @@
         "tauri-ohos-dependency-cohort",
         "ohos-native-toolchain-inputs"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Selected OH integration paths only; no whole-repository history review.",
       "source_reported_validation": "Source claims retained in README/issue snapshots; none rerun.",
       "review_status": "complete-for-listed-paths-after-index-check",
@@ -1303,8 +1311,8 @@
       "aliases": [],
       "fork_family": "LeenHawk experimental Tauri stack",
       "selected_ref": "main",
-      "observed_commit": "85d2703fd5fc295995099577419e0c90048e16bd",
-      "analyzed_commit": "85d2703fd5fc295995099577419e0c90048e16bd",
+      "observed_commit": "76e1d462d86759493dcd2f71d985eb93c8bb9a9c",
+      "analyzed_commit": "76e1d462d86759493dcd2f71d985eb93c8bb9a9c",
       "license": "AGPL-3.0-or-later",
       "license_notice": "maintenance/licenses/tauri-gproxy-AGPL-3.0-or-later.txt",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/tauri-gproxy",
@@ -1329,10 +1337,12 @@
       "knowledge_ids": [
         "native-ohos-shared-library-elf-layout",
         "tauri-ohos-dependency-cohort",
-        "tauri-ohos-ability-host"
+        "tauri-ohos-ability-host",
+        "tauri-ohos-back-navigation-and-terminate",
+        "tauri-ohos-appgallery-template-label-and-icon"
       ],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Selected OH runtime/host/dependency/ELF packaging mechanisms only. Background service implementations were not reviewed.",
       "source_reported_validation": "Documentation reports HAP execution on an emulator and CI builds, not physical-device startup/tray/background survival. None rerun.",
       "review_status": "complete-for-listed-paths-after-index-check",
@@ -1364,8 +1374,8 @@
         "docs/tauri_ohos_status_report.md"
       ],
       "knowledge_ids": [],
-      "last_run": "2026-11-06-update-and-discovery.json",
-      "checked_at": "2026-11-06",
+      "last_run": "2026-12-10-update.json",
+      "checked_at": "2026-12-10",
       "coverage": "Partial documentation and root manifest screening; backend review deferred because vendor gitlinks are uninitialized and .gitmodules is absent.",
       "source_reported_validation": "Status report claims rendering and IPC success; historical XComponent and current Ability lifecycle sections coexist. Not reproduced or promoted into guidance.",
       "review_status": "partial retained: unchanged vendor gitlinks and absent .gitmodules; backend resolution still incomplete",
@@ -1392,8 +1402,8 @@
       "knowledge_ids": [
         "native-statusbar-event-routing"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1429,8 +1439,8 @@
         "tauri-ohos-platform-plugin-gates",
         "tauri-ohos-web-storage-fallback"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1459,8 +1469,8 @@
       "knowledge_ids": [
         "kmp-ohos-coil-native-decoder"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1488,8 +1498,8 @@
       "knowledge_ids": [
         "electron-ohos-sessionmanager-prerequisite"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -1513,8 +1523,8 @@
       "knowledge_ids": [
         "flutter-ohos-add-to-app-container-lifecycle"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -1536,8 +1546,8 @@
       "knowledge_ids": [
         "incoming-wants-before-runtime-ready"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1566,8 +1576,8 @@
       "knowledge_ids": [
         "flutter-ohos-pcm-record-stream"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1597,8 +1607,8 @@
         "napi-thread-and-handle-lifetime",
         "tauri-ohos-production-custom-protocol"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -1609,8 +1619,8 @@
       "framework": "kotlin-multiplatform",
       "aliases": [],
       "selected_ref": "main",
-      "observed_commit": "981167b28a2f8497e983d6a602e1a86ebfb0973f",
-      "analyzed_commit": "981167b28a2f8497e983d6a602e1a86ebfb0973f",
+      "observed_commit": "1d1e66187713573c4af2787de17c9ec1e995d11b",
+      "analyzed_commit": "1d1e66187713573c4af2787de17c9ec1e995d11b",
       "license": "MIT; bundled SQLite has its own public-domain notice.",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/2026-10-27/kuikly-sqlite.git",
       "working_tree_status": "bare research repository; no checkout",
@@ -1620,10 +1630,11 @@
         "kuiklySqlite/src/nativeMain/cinterop/sqlite3.def"
       ],
       "knowledge_ids": [
-        "kmp-ohos-sqlite-cinterop"
+        "kmp-ohos-sqlite-cinterop",
+        "kmp-ohos-kba-clang-xcode-target-conditionals-shim"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1649,8 +1660,8 @@
       "knowledge_ids": [
         "native-dependency-closure"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1677,8 +1688,8 @@
       "knowledge_ids": [
         "electron-ohos-harmonyshare-image-receive"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1705,8 +1716,8 @@
       "knowledge_ids": [
         "qt-ohos-terminal-direct-key-input"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1720,8 +1731,8 @@
       "framework": "react-native",
       "aliases": [],
       "selected_ref": "master",
-      "observed_commit": "799c7f084c8243e15335efba2a2458ab391e656f",
-      "analyzed_commit": "799c7f084c8243e15335efba2a2458ab391e656f",
+      "observed_commit": "b309470ed463dfd1fe0b44faccac878134b8cc72",
+      "analyzed_commit": "b309470ed463dfd1fe0b44faccac878134b8cc72",
       "license": "MIT",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/2026-10-27/rnoh-gesture-handler.git",
       "working_tree_status": "bare research repository; no checkout",
@@ -1733,10 +1744,12 @@
         "react-native-harmony-gesture-handler/package.json"
       ],
       "knowledge_ids": [
-        "rnoh-gesture-scroll-frame-hold"
+        "rnoh-gesture-scroll-frame-hold",
+        "rnoh-gesture-scroll-cant-move-takeover",
+        "rnoh-gesture-rn-touch-lock-sharing"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1763,8 +1776,8 @@
       "knowledge_ids": [
         "rnoh-window-keep-screen-on"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1792,8 +1805,8 @@
       "knowledge_ids": [
         "rnoh-offline-bundle-and-fonts"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -1818,8 +1831,8 @@
         "native-subwindow-async-transaction",
         "rnoh-splash-native-readiness"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1850,8 +1863,8 @@
         "native-gstreamer-explicit-audio-sink",
         "native-gstreamer-plugin-registry"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1879,8 +1892,8 @@
       "knowledge_ids": [
         "rnoh-relationalstore-sql-contract"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
       "license_notices": [
@@ -1908,8 +1921,8 @@
       "knowledge_ids": [
         "kmp-ohos-sqlite-cinterop"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Complete selected-mechanism source review at the pinned snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -1931,8 +1944,8 @@
         "ohos-exec-helper-permission-section",
         "qt-ohos-focusin-after-modal-exec"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism source review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -1954,8 +1967,8 @@
         "ohos-musl-symbol-interposition-localize",
         "ohos-fontconfig-sandbox-bootstrap"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism source review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -1968,8 +1981,8 @@
         "https://gitcode.com/CPF-RN/rntpc_clipboard"
       ],
       "selected_ref": "master",
-      "observed_commit": "bacd93c0c49199482095ecbec91d8dac221c4b9c",
-      "analyzed_commit": "bacd93c0c49199482095ecbec91d8dac221c4b9c",
+      "observed_commit": "e8c6e9a433b4478a6fb3cbcbf3a44b1f25834829",
+      "analyzed_commit": "e8c6e9a433b4478a6fb3cbcbf3a44b1f25834829",
       "license": "MIT",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/2026-11-06/rntpc-clipboard.git",
       "working_tree_status": "bare research repository; no checkout",
@@ -1977,10 +1990,11 @@
         "pasteboard-serialize-setdata",
         "pasteboard-image-pixelmap-plus-encoded-record"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism source review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
-      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
+      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
+      "update_ref": "refs/kb-update/master"
     },
     {
       "id": "rnoh-keyboard-insets",
@@ -1997,8 +2011,8 @@
       "knowledge_ids": [
         "rnoh-keyboard-avoidance-animated-insets"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism source review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2020,8 +2034,8 @@
         "kmp-ohos-libcxx-shared-staging",
         "arkweb-javascriptproxy-deferred-reply"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism source review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2042,8 +2056,8 @@
       "knowledge_ids": [
         "rust-ohos-tls-without-openssl"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism source review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2056,18 +2070,25 @@
         "https://gitcode.com/LiquidStudio/zcode"
       ],
       "selected_ref": "main",
-      "observed_commit": "cf3f16ab5c8279104fbdfb0948307167efc2db0d",
-      "analyzed_commit": "cf3f16ab5c8279104fbdfb0948307167efc2db0d",
+      "observed_commit": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+      "analyzed_commit": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
       "license": "No repository-level license found. Hash-only evidence retained.",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/2026-11-06/zcode-ohos.git",
       "working_tree_status": "bare research repository; no checkout",
       "knowledge_ids": [
-        "ohos-usbfs-preload-compat"
+        "ohos-usbfs-preload-compat",
+        "ohos-full-disk-manual-settings-grant",
+        "ohos-codesign-kernel-permissions-non-bypass",
+        "ohos-nonblocking-fifo-short-write-eagain",
+        "electron-ohos-system-theme-color-mode-bridge",
+        "electron-ohos-appspawn-no-direct-process-exit",
+        "electron-ohos-addon-hap-libs-and-explicit-napi-register"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism source review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
-      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
+      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
+      "update_ref": "refs/kb-update/main"
     },
     {
       "id": "electron-ohos-bridge",
@@ -2078,8 +2099,8 @@
         "https://gitcode.com/he-nan/electron-ohos-bridge"
       ],
       "selected_ref": "main",
-      "observed_commit": "175b60bcd859a6cf7932cdad3678967676877594",
-      "analyzed_commit": "175b60bcd859a6cf7932cdad3678967676877594",
+      "observed_commit": "dfe61f8c5a63e25fed51253b8eed5ab4889a8703",
+      "analyzed_commit": "dfe61f8c5a63e25fed51253b8eed5ab4889a8703",
       "license": "No repository license at root; reviewed adapter files state Huawei, all rights reserved; vendored aki is Apache-2.0. Hash-only evidence retained.",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/2026-11-06/electron-ohos-bridge.git",
       "working_tree_status": "bare research repository; no checkout",
@@ -2087,10 +2108,11 @@
         "electron-ohos-arkts-call-bridge",
         "ohos-input-injection-authorization"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism source review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
-      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
+      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
+      "update_ref": "refs/kb-update/main"
     },
     {
       "id": "pc-handwriting-pad",
@@ -2110,8 +2132,8 @@
         "ohos-usb-driver-extension-binding",
         "ohos-virtual-hid-device-injection"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-update-and-discovery.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism source review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2135,8 +2157,8 @@
         "ohos-git-ssh-sandbox-identity",
         "electron-ohos-crash-window-not-shown"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2158,8 +2180,8 @@
         "electron-ohos-close-reload-forced-exit",
         "electron-ohos-execpath-appspawn-fork"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2181,8 +2203,8 @@
         "electron-ohos-resfile-flat-node-modules",
         "electron-ohos-execpath-appspawn-fork"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2203,8 +2225,8 @@
       "knowledge_ids": [
         "electron-ohos-exec-path-metadata"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2226,8 +2248,8 @@
         "ohos-system-download-to-public-downloads",
         "flutter-ohos-background-callback-engine"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2240,18 +2262,19 @@
         "https://gitcode.com/oh-flutter/flutter_tts_ohos"
       ],
       "selected_ref": "master",
-      "observed_commit": "79bdecaefa19dd9ea53403ee5da46462a3332651",
-      "analyzed_commit": "79bdecaefa19dd9ea53403ee5da46462a3332651",
+      "observed_commit": "e59b9d5af22de8e4132aca84e8780595d997e6c6",
+      "analyzed_commit": "e59b9d5af22de8e4132aca84e8780595d997e6c6",
       "license": "MIT",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/2026-11-06/flutter-tts-ohos.git",
       "working_tree_status": "bare research repository; no checkout",
       "knowledge_ids": [
         "ohos-tts-playback-completion-and-voice-rebind"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
-      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
+      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
+      "update_ref": "refs/kb-update/master"
     },
     {
       "id": "flutter-harmony-ebook",
@@ -2273,8 +2296,8 @@
         "document-picker-uri-access",
         "typed-channel-payload-extraction"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2297,8 +2320,8 @@
         "qt-pyqt-ohos-ghost-tooltip-windows",
         "qt5-ohos-foreign-gl-video-window"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2320,8 +2343,8 @@
         "qt-pyqt-ohos-embedded-cpython-launcher",
         "python-ohos-extension-suffix-match"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2342,8 +2365,8 @@
       "knowledge_ids": [
         "ohos-embedded-interpreter-in-process"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
       "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
     },
@@ -2356,18 +2379,19 @@
         "https://gitcode.com/CPF-KMP-CMP/ohos-kmp-toolchain"
       ],
       "selected_ref": "develop",
-      "observed_commit": "94c4aa6365e79b2a2ffb4f870efd8699b1aa712c",
-      "analyzed_commit": "94c4aa6365e79b2a2ffb4f870efd8699b1aa712c",
+      "observed_commit": "f701762273514f07bdf742e0d56d9be53e657193",
+      "analyzed_commit": "f701762273514f07bdf742e0d56d9be53e657193",
       "license": "Apache-2.0",
       "local_path": "/Users/mac/projects/harmonyos-kb-research/2026-11-06/ohos-kmp-toolchain.git",
       "working_tree_status": "bare research repository; no checkout",
       "knowledge_ids": [
         "kmp-ohos-lldb-native-attach"
       ],
-      "checked_at": "2026-11-06",
-      "last_run": "2026-11-06-deferred-leads.json",
+      "checked_at": "2026-12-10",
+      "last_run": "2026-12-10-update.json",
       "coverage": "Selected-mechanism review at the pinned shallow snapshot; no whole-repository/history or feature-completeness claim.",
-      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed."
+      "source_reported_validation": "Any build/device/PC claims in retained source documents are author reports only; no application build or runtime test was executed.",
+      "update_ref": "refs/kb-update/develop"
     }
   ]
 }

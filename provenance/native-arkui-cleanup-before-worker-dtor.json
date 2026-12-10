@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "native-arkui-cleanup-before-worker-dtor",
+  "sources": [
+    {
+      "collection": "kuiklyui",
+      "original_path": "core-render-ohos/src/main/cpp/libohos_render/expand/components/view/KRView.cpp",
+      "snapshot": "provenance/snapshots/projects/kuiklyui/2026-12-10/core-render-ohos/src/main/cpp/libohos_render/expand/components/view/KRView.cpp",
+      "sha256": "f1e9e7f0ff2468f6a86e802228347d1b332bf77556512e52686e7c2c6ce15e92",
+      "revision": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+      "license": "KuiklyUI License (custom; see LICENSE).",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed.",
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ],
+  "source_reported_evidence": [
+    "Source commit includes crash stack showing ~KRView -> CleanupHandleNodes -> ArkUINativeGestureAPI::removeGestureFromNode -> KREnsureMainThreadChecker invoked from KRThread::TimerCloseCb / uv_run on a worker thread."
+  ]
+}

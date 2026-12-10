@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "arkts-strict-type-awaited-napi-results",
+  "sources": [
+    {
+      "collection": "liberika",
+      "original_path": "packages/erika_flutter/ohos/src/main/ets/components/plugin/ErikaFlutterPlugin.ets",
+      "snapshot": "provenance/snapshots/projects/liberika/2026-12-10/packages/erika_flutter/ohos/src/main/ets/components/plugin/ErikaFlutterPlugin.ets",
+      "sha256": "c5dd39642139b19661ab122aa34a359b0c17701bf2e102f2eb2ac4ccb042f069",
+      "revision": "ef9916e9b9e8c3cd1df00d83ec0dd5a796d9ec20",
+      "license": "MPL-2.0; individual components retain their licenses.",
+      "url": "https://github.com/AimesSoft/liberika",
+      "evidence_note": "Pinned source review only; no source setup, build, device or PC execution."
+    }
+  ],
+  "transformations": [
+    "Generalized the reviewed mechanism and removed project/research identity from consumer guidance.",
+    "Checks describe proposed acceptance cases; they were not executed.",
+    "Common classification is a curator inference from the native/platform contract, not corroboration on other frameworks."
+  ],
+  "limitations": [
+    "No application build, device, emulator or PC validation performed by this curation.",
+    "Selected implementation paths only; published-package behavior is not established."
+  ]
+}

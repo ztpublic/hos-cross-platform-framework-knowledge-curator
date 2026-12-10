@@ -1,0 +1,626 @@
+[
+  {
+    "id": "dsh-desktop-hos",
+    "selected_ref": "main",
+    "previous_analyzed": "6ca565388192c25dac3c4e456707084ce9c3d5bb",
+    "previous_observed": "6ca565388192c25dac3c4e456707084ce9c3d5bb",
+    "observed_commit": "7791116e03c31c90247dff8be47cb47d569fa951",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "klayout-on-harmony-pc",
+    "selected_ref": "main",
+    "previous_analyzed": "0189b4544a8065b2fad7ccb0fd1085c48964aacc",
+    "previous_observed": "0189b4544a8065b2fad7ccb0fd1085c48964aacc",
+    "observed_commit": "0189b4544a8065b2fad7ccb0fd1085c48964aacc",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "ohos-pc-launcher",
+    "selected_ref": "master",
+    "previous_analyzed": "32bda56b4a10ebfeab875cb25566a5e8fb2a5d11",
+    "previous_observed": "32bda56b4a10ebfeab875cb25566a5e8fb2a5d11",
+    "observed_commit": "32bda56b4a10ebfeab875cb25566a5e8fb2a5d11",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "compose-multiplatform-harmony",
+    "selected_ref": "main",
+    "previous_analyzed": "c00cc1434124c9fae8bcb943e88c44a8b3f2c5d1",
+    "previous_observed": "c00cc1434124c9fae8bcb943e88c44a8b3f2c5d1",
+    "observed_commit": "c00cc1434124c9fae8bcb943e88c44a8b3f2c5d1",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "react-native-harmony-seed",
+    "selected_ref": "main",
+    "previous_analyzed": "74c23b6959e7d019e7a9d23c12296210cb6f1eb1",
+    "previous_observed": "74c23b6959e7d019e7a9d23c12296210cb6f1eb1",
+    "observed_commit": "74c23b6959e7d019e7a9d23c12296210cb6f1eb1",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "doubao-watermark-lab",
+    "selected_ref": "main",
+    "previous_analyzed": "d255b093a4a0fc0ae6c63df2201b566d784f632f",
+    "previous_observed": "d255b093a4a0fc0ae6c63df2201b566d784f632f",
+    "observed_commit": "d255b093a4a0fc0ae6c63df2201b566d784f632f",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "ohshark",
+    "selected_ref": "main",
+    "previous_analyzed": "7709f2691eb96a7fdae6ecbdf5273b055d5f425c",
+    "previous_observed": "7709f2691eb96a7fdae6ecbdf5273b055d5f425c",
+    "observed_commit": "7709f2691eb96a7fdae6ecbdf5273b055d5f425c",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "vlc-qt6-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "26f09d950fe1f2cebdd3e60b9c9b047041cbe91c",
+    "previous_observed": "26f09d950fe1f2cebdd3e60b9c9b047041cbe91c",
+    "observed_commit": "26f09d950fe1f2cebdd3e60b9c9b047041cbe91c",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "freecad-on-harmonyos",
+    "selected_ref": "main",
+    "previous_analyzed": "24d78fcc76cc4af439c7c3268c7ba81e3c664c56",
+    "previous_observed": "24d78fcc76cc4af439c7c3268c7ba81e3c664c56",
+    "observed_commit": "24d78fcc76cc4af439c7c3268c7ba81e3c664c56",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "scidavis-for-harmonyos",
+    "selected_ref": "main",
+    "previous_analyzed": "a1e9e3d71f617691d98061fcf4c966132241fd07",
+    "previous_observed": "a1e9e3d71f617691d98061fcf4c966132241fd07",
+    "observed_commit": "a1e9e3d71f617691d98061fcf4c966132241fd07",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "electron-egg-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "dd01a12db46e77d2879c823fe6b70a594bad3df0",
+    "previous_observed": "dd01a12db46e77d2879c823fe6b70a594bad3df0",
+    "observed_commit": "dd01a12db46e77d2879c823fe6b70a594bad3df0",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "ohos-ktouch",
+    "selected_ref": "main",
+    "previous_analyzed": "3a986f032d3663e51dd8af773e2c9b80f072da9c",
+    "previous_observed": "3a986f032d3663e51dd8af773e2c9b80f072da9c",
+    "observed_commit": "3a986f032d3663e51dd8af773e2c9b80f072da9c",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "drawio-in-harmony",
+    "selected_ref": "main",
+    "previous_analyzed": "ca26149d68de99ede846b586d63286a128757a98",
+    "previous_observed": "ca26149d68de99ede846b586d63286a128757a98",
+    "observed_commit": "e2a76f9b4945a2346d2f94499c551a20a9ec621f",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "ohos-jupyter",
+    "selected_ref": "main",
+    "previous_analyzed": "d986202aa34985a5319b78a12f3dd62a6eb69b97",
+    "previous_observed": "d986202aa34985a5319b78a12f3dd62a6eb69b97",
+    "observed_commit": "d986202aa34985a5319b78a12f3dd62a6eb69b97",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "harmonykmp",
+    "selected_ref": "main",
+    "previous_analyzed": "4b1ab9cc8976a4edf65a833cf7e0dae745ae0f4a",
+    "previous_observed": "4b1ab9cc8976a4edf65a833cf7e0dae745ae0f4a",
+    "observed_commit": "4b1ab9cc8976a4edf65a833cf7e0dae745ae0f4a",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "ohos-electron-hap",
+    "selected_ref": "main",
+    "previous_analyzed": "0da7eb4c57a21e6ca0cffac247fb26977cb42f9d",
+    "previous_observed": "0da7eb4c57a21e6ca0cffac247fb26977cb42f9d",
+    "observed_commit": "0da7eb4c57a21e6ca0cffac247fb26977cb42f9d",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "ohos-joplin",
+    "selected_ref": "main",
+    "previous_analyzed": "73046474f46269de177b78427b12f0c27888fe6b",
+    "previous_observed": "73046474f46269de177b78427b12f0c27888fe6b",
+    "observed_commit": "73046474f46269de177b78427b12f0c27888fe6b",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "notepad-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "901ba4972ba90442008669dfa6eb916869d506e0",
+    "previous_observed": "901ba4972ba90442008669dfa6eb916869d506e0",
+    "observed_commit": "901ba4972ba90442008669dfa6eb916869d506e0",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "pure-live-ohos",
+    "selected_ref": "ohos-support",
+    "previous_analyzed": "e55f82c8d78d54cdd90aeab0db7dc6a7b10b9fc2",
+    "previous_observed": "e55f82c8d78d54cdd90aeab0db7dc6a7b10b9fc2",
+    "observed_commit": "e55f82c8d78d54cdd90aeab0db7dc6a7b10b9fc2",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "kuiklyui",
+    "selected_ref": "main",
+    "previous_analyzed": "9309a6175a419c58de5f4a573398177106193bb1",
+    "previous_observed": "9309a6175a419c58de5f4a573398177106193bb1",
+    "observed_commit": "f6e33caeac8e7b669da0743d66e32d6ca766362f",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "expo-device-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "931b46347a4eafc64b778b9ce4889891954572f1",
+    "previous_observed": "931b46347a4eafc64b778b9ce4889891954572f1",
+    "observed_commit": "931b46347a4eafc64b778b9ce4889891954572f1",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "filekit-ohos",
+    "selected_ref": "0.12.0-OH-1.0.0",
+    "previous_analyzed": "f44915a297d555a614b965f2245c09ade5183c8a",
+    "previous_observed": "f44915a297d555a614b965f2245c09ade5183c8a",
+    "observed_commit": "f44915a297d555a614b965f2245c09ade5183c8a",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "flameshot-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "6ce0dbe9354c02e65b8eb688a495c6a3c4bd34b9",
+    "previous_observed": "6ce0dbe9354c02e65b8eb688a495c6a3c4bd34b9",
+    "observed_commit": "6ce0dbe9354c02e65b8eb688a495c6a3c4bd34b9",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "flutter-embed-into-qt",
+    "selected_ref": "master",
+    "previous_analyzed": "560e6f12aa994e09bfcc5671a4b59c4154cb6713",
+    "previous_observed": "560e6f12aa994e09bfcc5671a4b59c4154cb6713",
+    "observed_commit": "560e6f12aa994e09bfcc5671a4b59c4154cb6713",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "hachimi-world-ohos",
+    "selected_ref": "ohos-dev",
+    "previous_analyzed": "7d7bfa45badf4c1a39810eb9708d1f0abda8d494",
+    "previous_observed": "7d7bfa45badf4c1a39810eb9708d1f0abda8d494",
+    "observed_commit": "7d7bfa45badf4c1a39810eb9708d1f0abda8d494",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "kamel-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "612405078c1bc4bfd540820fb0c3e087f6cef443",
+    "previous_observed": "612405078c1bc4bfd540820fb0c3e087f6cef443",
+    "observed_commit": "612405078c1bc4bfd540820fb0c3e087f6cef443",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "kotlinx-io-ohos",
+    "selected_ref": "master",
+    "previous_analyzed": "97d2c325f6846ff2764f1509577e0aa1036f1bfc",
+    "previous_observed": "97d2c325f6846ff2764f1509577e0aa1036f1bfc",
+    "observed_commit": "97d2c325f6846ff2764f1509577e0aa1036f1bfc",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "kuikly-mmkv",
+    "selected_ref": "main",
+    "previous_analyzed": "e1d6192802707ad3ef12b499065f121cfc2fad5c",
+    "previous_observed": "e1d6192802707ad3ef12b499065f121cfc2fad5c",
+    "observed_commit": "e1d6192802707ad3ef12b499065f121cfc2fad5c",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "liberika",
+    "selected_ref": "main",
+    "previous_analyzed": "bf6f17b883ca91cb2b6076597d41c1bebc1d5166",
+    "previous_observed": "bf6f17b883ca91cb2b6076597d41c1bebc1d5166",
+    "observed_commit": "ef9916e9b9e8c3cd1df00d83ec0dd5a796d9ec20",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "persepolis-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "6930d745a6ad44a51da06b1fe263beb3a5a29ef9",
+    "previous_observed": "6930d745a6ad44a51da06b1fe263beb3a5a29ef9",
+    "observed_commit": "6930d745a6ad44a51da06b1fe263beb3a5a29ef9",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "rnoh-skia-ohos",
+    "selected_ref": "sig",
+    "previous_analyzed": "a9c799e33238ee13ea25853f805d91fde7094939",
+    "previous_observed": "a9c799e33238ee13ea25853f805d91fde7094939",
+    "observed_commit": "a9c799e33238ee13ea25853f805d91fde7094939",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "tex-ide-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "87adaaedca76c355ff835e1ad2308c820d2804f5",
+    "previous_observed": "87adaaedca76c355ff835e1ad2308c820d2804f5",
+    "observed_commit": "87adaaedca76c355ff835e1ad2308c820d2804f5",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "vscodium-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "917701c94d7c077a8f2df5958b25f1dc58890bce",
+    "previous_observed": "917701c94d7c077a8f2df5958b25f1dc58890bce",
+    "observed_commit": "917701c94d7c077a8f2df5958b25f1dc58890bce",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "tauri-demo",
+    "selected_ref": "master",
+    "previous_analyzed": "9f740694f96cc313bb34c472207dc872ac3bd5a5",
+    "previous_observed": "9f740694f96cc313bb34c472207dc872ac3bd5a5",
+    "observed_commit": "9f740694f96cc313bb34c472207dc872ac3bd5a5",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "tauri-ohos-test",
+    "selected_ref": "main",
+    "previous_analyzed": "cc73aeea903ec135cf8c445fb46d98cd93403c7e",
+    "previous_observed": "cc73aeea903ec135cf8c445fb46d98cd93403c7e",
+    "observed_commit": "cc73aeea903ec135cf8c445fb46d98cd93403c7e",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "tauri-open-harmony",
+    "selected_ref": "feat/open-harmony",
+    "previous_analyzed": "e3bf6eb168bacc7bb5c8c32d923bb8beaf77c92b",
+    "previous_observed": "e3bf6eb168bacc7bb5c8c32d923bb8beaf77c92b",
+    "observed_commit": "e3bf6eb168bacc7bb5c8c32d923bb8beaf77c92b",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "tauri-harmony-toolchain",
+    "selected_ref": "main",
+    "previous_analyzed": "39c84a15cb5945b2704a34550a6832e516721e03",
+    "previous_observed": "39c84a15cb5945b2704a34550a6832e516721e03",
+    "observed_commit": "39c84a15cb5945b2704a34550a6832e516721e03",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "tauri-gproxy",
+    "selected_ref": "main",
+    "previous_analyzed": "85d2703fd5fc295995099577419e0c90048e16bd",
+    "previous_observed": "85d2703fd5fc295995099577419e0c90048e16bd",
+    "observed_commit": "76e1d462d86759493dcd2f71d985eb93c8bb9a9c",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "frankplus-tauri-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": null,
+    "previous_observed": "7b1f158688978f87a257481cee3d743718446cff",
+    "observed_commit": "7b1f158688978f87a257481cee3d743718446cff",
+    "status": "ANALYZED_NULL_SAME_OBS"
+  },
+  {
+    "id": "bitfun-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "03084ca3966b62ea5237eccbc653a83e14552c44",
+    "previous_observed": "03084ca3966b62ea5237eccbc653a83e14552c44",
+    "observed_commit": "03084ca3966b62ea5237eccbc653a83e14552c44",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "cc-switch-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "ad4deb22727947307012441eee0a48202aebadf8",
+    "previous_observed": "ad4deb22727947307012441eee0a48202aebadf8",
+    "observed_commit": "ad4deb22727947307012441eee0a48202aebadf8",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "coil-ohos",
+    "selected_ref": "ohos",
+    "previous_analyzed": "26ccb2b79ab9ec1a3365261c7a07a92fcf684dbb",
+    "previous_observed": "26ccb2b79ab9ec1a3365261c7a07a92fcf684dbb",
+    "observed_commit": "26ccb2b79ab9ec1a3365261c7a07a92fcf684dbb",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "electron-shell",
+    "selected_ref": "main",
+    "previous_analyzed": "3f4ab0c769cc667a54d5eaa58a5fdaecc7e69c56",
+    "previous_observed": "3f4ab0c769cc667a54d5eaa58a5fdaecc7e69c56",
+    "observed_commit": "3f4ab0c769cc667a54d5eaa58a5fdaecc7e69c56",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "flutter-add2app",
+    "selected_ref": "main",
+    "previous_analyzed": "89a89651baaf1769c2e7f87edf6ebd01deaf0af6",
+    "previous_observed": "89a89651baaf1769c2e7f87edf6ebd01deaf0af6",
+    "observed_commit": "89a89651baaf1769c2e7f87edf6ebd01deaf0af6",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "flutter-app-links",
+    "selected_ref": "main",
+    "previous_analyzed": "dc57b12b34e7e66fe90558be8f29c082c4d3dce0",
+    "previous_observed": "dc57b12b34e7e66fe90558be8f29c082c4d3dce0",
+    "observed_commit": "dc57b12b34e7e66fe90558be8f29c082c4d3dce0",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "flutter-record-ohos",
+    "selected_ref": "bruce/ohos-startstream-fix",
+    "previous_analyzed": "2c0c5f9e000ea78ff97e9c86a71f021a8f33dfc1",
+    "previous_observed": "2c0c5f9e000ea78ff97e9c86a71f021a8f33dfc1",
+    "observed_commit": "2c0c5f9e000ea78ff97e9c86a71f021a8f33dfc1",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "harmony-tauri-app",
+    "selected_ref": "main",
+    "previous_analyzed": "fb4d06c8f88b21e66fdb0696975fbb7a4bfc3423",
+    "previous_observed": "fb4d06c8f88b21e66fdb0696975fbb7a4bfc3423",
+    "observed_commit": "fb4d06c8f88b21e66fdb0696975fbb7a4bfc3423",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "kuikly-sqlite",
+    "selected_ref": "main",
+    "previous_analyzed": "981167b28a2f8497e983d6a602e1a86ebfb0973f",
+    "previous_observed": "981167b28a2f8497e983d6a602e1a86ebfb0973f",
+    "observed_commit": "1d1e66187713573c4af2787de17c9ec1e995d11b",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "letos-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "8ca336a91f852e328a2f2e37f3c622aeb2b444c0",
+    "previous_observed": "8ca336a91f852e328a2f2e37f3c622aeb2b444c0",
+    "observed_commit": "8ca336a91f852e328a2f2e37f3c622aeb2b444c0",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "marktext-ohos",
+    "selected_ref": "master",
+    "previous_analyzed": "04f5442b5d8b3f130ed535d96f16f9f017d824b1",
+    "previous_observed": "04f5442b5d8b3f130ed535d96f16f9f017d824b1",
+    "observed_commit": "04f5442b5d8b3f130ed535d96f16f9f017d824b1",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "qterminal-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "1342444d525418989a2fc9a5b7f77b9eeb6213c1",
+    "previous_observed": "1342444d525418989a2fc9a5b7f77b9eeb6213c1",
+    "observed_commit": "1342444d525418989a2fc9a5b7f77b9eeb6213c1",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "rnoh-gesture-handler",
+    "selected_ref": "master",
+    "previous_analyzed": "799c7f084c8243e15335efba2a2458ab391e656f",
+    "previous_observed": "799c7f084c8243e15335efba2a2458ab391e656f",
+    "observed_commit": "b309470ed463dfd1fe0b44faccac878134b8cc72",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "rnoh-keep-awake",
+    "selected_ref": "main",
+    "previous_analyzed": "b71e63120bab682874a9547efa2d94747fa2a59f",
+    "previous_observed": "b71e63120bab682874a9547efa2d94747fa2a59f",
+    "observed_commit": "b71e63120bab682874a9547efa2d94747fa2a59f",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "rnoh-on-harmony-pc",
+    "selected_ref": "main",
+    "previous_analyzed": "2c6e1c2e2b1382fdaf763b76afaaa89adc366c07",
+    "previous_observed": "2c6e1c2e2b1382fdaf763b76afaaa89adc366c07",
+    "observed_commit": "2c6e1c2e2b1382fdaf763b76afaaa89adc366c07",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "rnoh-splash-screen",
+    "selected_ref": "master",
+    "previous_analyzed": "3ac461bcdddc015be7e1e627074120f19b4bc3b7",
+    "previous_observed": "3ac461bcdddc015be7e1e627074120f19b4bc3b7",
+    "observed_commit": "3ac461bcdddc015be7e1e627074120f19b4bc3b7",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "strawberry-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "b660caea79bac6a5369f82eef6c9bb9c0febcada",
+    "previous_observed": "b660caea79bac6a5369f82eef6c9bb9c0febcada",
+    "observed_commit": "b660caea79bac6a5369f82eef6c9bb9c0febcada",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "tsl-editor",
+    "selected_ref": "main",
+    "previous_analyzed": "bbbc93bc085d55b33c4eea536a4d77922fb0fa3a",
+    "previous_observed": "bbbc93bc085d55b33c4eea536a4d77922fb0fa3a",
+    "observed_commit": "bbbc93bc085d55b33c4eea536a4d77922fb0fa3a",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "vbsqlite-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "734e996936cccc5e582521db511259133b958526",
+    "previous_observed": "734e996936cccc5e582521db511259133b958526",
+    "observed_commit": "734e996936cccc5e582521db511259133b958526",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "qt-creator-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "ac0350dda3ace06b033f6402aea745a3f0cdb7dc",
+    "previous_observed": "ac0350dda3ace06b033f6402aea745a3f0cdb7dc",
+    "observed_commit": "ac0350dda3ace06b033f6402aea745a3f0cdb7dc",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "krita-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "f6d7b05d835dc1978227b5466475400aecdabb63",
+    "previous_observed": "f6d7b05d835dc1978227b5466475400aecdabb63",
+    "observed_commit": "f6d7b05d835dc1978227b5466475400aecdabb63",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "rntpc-clipboard",
+    "selected_ref": "master",
+    "previous_analyzed": "bacd93c0c49199482095ecbec91d8dac221c4b9c",
+    "previous_observed": "bacd93c0c49199482095ecbec91d8dac221c4b9c",
+    "observed_commit": "e8c6e9a433b4478a6fb3cbcbf3a44b1f25834829",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "rnoh-keyboard-insets",
+    "selected_ref": "main",
+    "previous_analyzed": "62f2e7fcaa6f872f6710f11ab1b9eabbee6ffefe",
+    "previous_observed": "62f2e7fcaa6f872f6710f11ab1b9eabbee6ffefe",
+    "observed_commit": "62f2e7fcaa6f872f6710f11ab1b9eabbee6ffefe",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "compose-webview-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "4ec89b2b5ceb7eb7a38c96cda16407993f12bb18",
+    "previous_observed": "4ec89b2b5ceb7eb7a38c96cda16407993f12bb18",
+    "observed_commit": "4ec89b2b5ceb7eb7a38c96cda16407993f12bb18",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "tauri-harmony-jianguoxu",
+    "selected_ref": "master",
+    "previous_analyzed": "61a2fdeb4910ec2dcf1d1d7e14af34b02b0ef1ce",
+    "previous_observed": "61a2fdeb4910ec2dcf1d1d7e14af34b02b0ef1ce",
+    "observed_commit": "61a2fdeb4910ec2dcf1d1d7e14af34b02b0ef1ce",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "zcode-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "cf3f16ab5c8279104fbdfb0948307167efc2db0d",
+    "previous_observed": "cf3f16ab5c8279104fbdfb0948307167efc2db0d",
+    "observed_commit": "16aeab974dfa0f3811ef09677e81a63ef2c377b7",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "electron-ohos-bridge",
+    "selected_ref": "main",
+    "previous_analyzed": "175b60bcd859a6cf7932cdad3678967676877594",
+    "previous_observed": "175b60bcd859a6cf7932cdad3678967676877594",
+    "observed_commit": "dfe61f8c5a63e25fed51253b8eed5ab4889a8703",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "pc-handwriting-pad",
+    "selected_ref": "main",
+    "previous_analyzed": "3e49b5fec34b27e4902c3e4f813849802091c109",
+    "previous_observed": "3e49b5fec34b27e4902c3e4f813849802091c109",
+    "observed_commit": "3e49b5fec34b27e4902c3e4f813849802091c109",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "github-desktop-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "53bfd6d3f5cdc9bf0b15b71aeaa17bffae52d629",
+    "previous_observed": "53bfd6d3f5cdc9bf0b15b71aeaa17bffae52d629",
+    "observed_commit": "53bfd6d3f5cdc9bf0b15b71aeaa17bffae52d629",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "theia-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "3bf82ba096549f4b2650fae57db2e53a9763f7fa",
+    "previous_observed": "3bf82ba096549f4b2650fae57db2e53a9763f7fa",
+    "observed_commit": "3bf82ba096549f4b2650fae57db2e53a9763f7fa",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "electron-harmonyos-kb",
+    "selected_ref": "main",
+    "previous_analyzed": "f30776c87ab77a0567eda8a76c8643725334a9ca",
+    "previous_observed": "f30776c87ab77a0567eda8a76c8643725334a9ca",
+    "observed_commit": "f30776c87ab77a0567eda8a76c8643725334a9ca",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "electron-ohos-adapt",
+    "selected_ref": "master",
+    "previous_analyzed": "990b266b6f36129322c2d8fad460bc19eef6ab6b",
+    "previous_observed": "990b266b6f36129322c2d8fad460bc19eef6ab6b",
+    "observed_commit": "990b266b6f36129322c2d8fad460bc19eef6ab6b",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "flutter-downloader-ohos",
+    "selected_ref": "master",
+    "previous_analyzed": "c9e13c0c3d5793a0762325125d0429be56197612",
+    "previous_observed": "c9e13c0c3d5793a0762325125d0429be56197612",
+    "observed_commit": "c9e13c0c3d5793a0762325125d0429be56197612",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "flutter-tts-ohos",
+    "selected_ref": "master",
+    "previous_analyzed": "79bdecaefa19dd9ea53403ee5da46462a3332651",
+    "previous_observed": "79bdecaefa19dd9ea53403ee5da46462a3332651",
+    "observed_commit": "e59b9d5af22de8e4132aca84e8780595d997e6c6",
+    "status": "ADVANCED"
+  },
+  {
+    "id": "flutter-harmony-ebook",
+    "selected_ref": "main",
+    "previous_analyzed": "b0336a709fb16d37d4ce21fd7e3f1d0c86fa5983",
+    "previous_observed": "b0336a709fb16d37d4ce21fd7e3f1d0c86fa5983",
+    "observed_commit": "b0336a709fb16d37d4ce21fd7e3f1d0c86fa5983",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "vidcutter-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "61c9f545894d24de3b3f93978108a6125b8deedc",
+    "previous_observed": "61c9f545894d24de3b3f93978108a6125b8deedc",
+    "observed_commit": "61c9f545894d24de3b3f93978108a6125b8deedc",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "openshot-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "786576d2df60053294f2bc7b7578eca3891c7a77",
+    "previous_observed": "786576d2df60053294f2bc7b7578eca3891c7a77",
+    "observed_commit": "786576d2df60053294f2bc7b7578eca3891c7a77",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "rstudio-ohos",
+    "selected_ref": "main",
+    "previous_analyzed": "9e45a1bfb26fb31e9fab0566888a52d803882131",
+    "previous_observed": "9e45a1bfb26fb31e9fab0566888a52d803882131",
+    "observed_commit": "9e45a1bfb26fb31e9fab0566888a52d803882131",
+    "status": "UNCHANGED"
+  },
+  {
+    "id": "ohos-kmp-toolchain",
+    "selected_ref": "develop",
+    "previous_analyzed": "94c4aa6365e79b2a2ffb4f870efd8699b1aa712c",
+    "previous_observed": "94c4aa6365e79b2a2ffb4f870efd8699b1aa712c",
+    "observed_commit": "f701762273514f07bdf742e0d56d9be53e657193",
+    "status": "ADVANCED"
+  }
+]
